@@ -2,15 +2,7 @@
 
 ![](https://komarev.com/ghpvc/?username=xolariis&color=FFFFFF&label=❤︎)
 
-![Untitled486_20261124041538.png](https://github.com/user-attachments/assets/81f45b14-d1f0-4ddb-a018-13e7d610611a)
-
----
-
-<details>
-  <summary> p᥆nyt᥆wn</summary>
-  
-  > freely c+h unless with friends, usually sitting in fandom areas. Do not copy/inpso off my skins, atleast ask. Don't approach me in a weird way if i'm not familiar with you, you'll just get ignored. Otherwise, don't be afraid to interact !
-</details>
+![Untitled490_20261220135551.png](https://github.com/user-attachments/assets/4876c40b-a3a0-4975-bedc-a37b5b34bc00
 
 ---
 
